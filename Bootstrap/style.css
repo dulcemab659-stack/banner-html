@@ -1,0 +1,39 @@
+@charset "UTF-8";
+/* CSS Document */
+
+.container-fluid {
+	background: rgba(172,37,52,1.00);
+	color:rgba(69,13,14,1.00); 
+	padding: 20px;
+	text-align: center;
+	height: 150px;
+	vertical-align: baseline;
+}
+.col-xl-4{
+	border: #941313;
+	background-color: lightcoral;
+	padding: 20px;
+	border-radius: 15px;
+	text-align: left;
+}
+
+.jumbotron{
+	font-family: Arial, Helvetica, sans-serif; 
+	background: aliceblue;
+	backface-visibility: hidden;
+	margin-top: 0;
+	margin-bottom: 0px;
+
+}
+
+.jumbotron button{
+	font-family: Arial, Helvetica, sans-serif;
+	margin: auto;
+	background-color: #9ca7e4;
+	width: 100px;
+	border-left: #7788e4;
+	border-radius: 5px;
+	border-color: #7788e4;
+	 box-shadow: -1px -1px 5px #3f56a3,
+                 1px 1px 3px #6e6eb6;
+	}
